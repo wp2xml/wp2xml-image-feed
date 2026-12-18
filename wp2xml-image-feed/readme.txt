@@ -2,9 +2,9 @@
 Contributors: rspranjitsingh
 Tags: rss, feed, featured image, media rss
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.2
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -39,13 +39,16 @@ The feed includes the latest 10 published posts by default.
 
 = Can the number of posts be changed? =
 
-Yes. Developers can use the `lirss_item_count` filter.
+Yes. Developers can use the `wp2xmlrss_item_count` filter.
 
 = What happens if a post has no featured image? =
 
 The plugin looks for the first image in the post content.
 
 == Changelog ==
+
+= 1.0.1 =
+* lirss_item_count is replaced with wp2xmlrss_item_count
 
 = 1.0.0 =
 * Initial release.

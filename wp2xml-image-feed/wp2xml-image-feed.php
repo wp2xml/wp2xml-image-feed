@@ -3,7 +3,7 @@
  * Plugin Name:       WP2XML Image Feed
  * Plugin URI:        https://wp2xml.com/wp2xml-rss-feed-with-image
  * Description:       Adds a valid RSS 2.0 feed with the latest 10 posts, each including its featured image (enclosure + media:content). Feed URL: /feed/wp2xml-image-feed/ (or /?feed=wp2xml-image-feed).
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 5.0
  * Requires PHP:      7.2
  * Author:            rspranjitsingh
@@ -115,7 +115,7 @@ final class WP2XML_Image_Feed {
 
 	/** Output the RSS 2.0 feed. */
 	public static function render_feed() {
-		$count = (int) apply_filters( 'lirss_item_count', self::ITEM_COUNT );
+		$count = (int) apply_filters( 'wp2xmlrss_item_count', self::ITEM_COUNT );
 		$count = max( 1, $count );
 
 		$query = new WP_Query(
